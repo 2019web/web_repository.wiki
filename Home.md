@@ -2,4 +2,5 @@
 # Welcome to the Bookstore-Online wiki!
 
 ## Getting Start
-1. [Readme](https://github.com/2019web/web_repository/blob/master/BookstoreOnline.md/ "Readme") for basic functions & backgrounds.
+1. [Readme](https://github.com/2019web/web_repository/blob/master/BookstoreOnline.md/ "Readme") for basic functions & backgrounds 2018/05/14.
+2. [Product Requirement Document](https://github.com/2019web/web_repository/blob/master/%E9%9C%80%E6%B1%82%E8%AF%B4%E6%98%8E.md "Product Requirement Document") 2018/05/20.
