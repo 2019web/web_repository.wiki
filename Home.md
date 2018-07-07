@@ -2,13 +2,12 @@
 # Welcome to the Bookstore-Online wiki!
 
 ## Getting Start
-1. [Readme](https://github.com/2019web/web_repository/blob/master/BookstoreOnline.md/) for basic functions & backgrounds
-2. [Product Requirement Document](https://github.com/2019web/web_repository/blob/master/%E9%9C%80%E6%B1%82%E8%AF%B4%E6%98%8E.md ) 
-3. [Models](https://github.com/2019web/web_repository/tree/master/%E5%BB%BA%E6%A8%A1 ) 
-   [UWE](https://github.com/2019web/web_repository/tree/master/UWE "UWE" ) 
-   [UML](https://github.com/2019web/web_repository/tree/master/UML_jpg "UML" ) 
-5. [Application Architecture](https://github.com/2019web/web_repository/blob/master/web%E5%BA%94%E7%94%A8%E6%9E%B6%E6%9E%84.pdf)
-6. [Application design ](https://github.com/2019web/web_repository/blob/master/web%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1.pdf)
-7. [Code] (https://github.com/2019web/web_repository/tree/master/Bookstore_code ) 
-11. [Application performance and usability analysis ](https://github.com/2019web/web_repository/blob/master/task11.pdf ) 
-12. [Security ](https://github.com/2019web/web_repository/blob/master/security)
+1. [task 2](https://github.com/2019web/web_repository/blob/master/BookstoreOnline.md/) for Project proposal 
+2. [task 3](https://github.com/2019web/web_repository/blob/master/%E9%9C%80%E6%B1%82%E8%AF%B4%E6%98%8E.md ) for Product Requirement Document
+3. [task 4](https://github.com/2019web/web_repository/tree/master/%E5%BB%BA%E6%A8%A1 ) for module
+   [taks 4](https://github.com/2019web/web_repository/tree/master/UWE ) for uwe
+5. [task 5](https://github.com/2019web/web_repository/blob/master/web%E5%BA%94%E7%94%A8%E6%9E%B6%E6%9E%84.pdf) for Application Architecture
+6. [task 6](https://github.com/2019web/web_repository/blob/master/web%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1.pdf) for Application design 
+7. [task 7] (https://github.com/2019web/web_repository/tree/master/Bookstore_code ) for source code
+10. [taske 11](https://github.com/2019web/web_repository/blob/master/task11.pdf ) for Application performance and usability analysis 
+11. [task 12](https://github.com/2019web/web_repository/blob/master/security) for Security
