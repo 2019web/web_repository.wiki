@@ -4,7 +4,7 @@
 4.  [taks 4](https://github.com/2019web/web_repository/tree/master/UWE ) uwe
 5.  [task 5](https://github.com/2019web/web_repository/blob/master/web%E5%BA%94%E7%94%A8%E6%9E%B6%E6%9E%84.pdf)Web应用架构设计
 6.  [task 6](https://github.com/2019web/web_repository/blob/master/web%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1.pdf) Web应用设计
-7.  [task 7](https://github.com/2019web/web_repository/tree/master/bookstore ) 项目源代码
+7.  [task 7](https://github.com/2019web/web_repository/tree/master/ssh_bookstore_mysql ) 项目源代码
 8.  [task 8](https://github.com/2019web/web_repository/blob/master/web%E5%BA%94%E7%94%A8%E6%B5%8B%E8%AF%95.pdf)Web应用测试
 9.  [task 9](https://github.com/2019web/web_repository/blob/master/web%E5%BA%94%E7%94%A8%E8%BF%90%E7%BB%B4 ) Web应用维护
 10. [task 10]( ) 组间交互
