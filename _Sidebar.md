@@ -1,11 +1,12 @@
-1.  [task 2](https://github.com/2019web/web_repository/blob/master/BookstoreOnline.md/) for Project proposal 
-2.  [task 3](https://github.com/2019web/web_repository/blob/master/%E9%9C%80%E6%B1%82%E8%AF%B4%E6%98%8E.md ) for Product Requirement Document
-3.  [task 4](https://github.com/2019web/web_repository/tree/master/%E5%BB%BA%E6%A8%A1 ) for module
-4.  [taks 4](https://github.com/2019web/web_repository/tree/master/UWE ) for uwe
-5.  [task 5](https://github.com/2019web/web_repository/blob/master/web%E5%BA%94%E7%94%A8%E6%9E%B6%E6%9E%84.pdf) for Application Architecture
-6.  [task 6](https://github.com/2019web/web_repository/blob/master/web%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1.pdf) for Application design 
-7.  [task 7](https://github.com/2019web/web_repository/tree/master/bookstore ) for source code
-8.
-9.  [task 9](https://github.com/2019web/web_repository/blob/master/web%E5%BA%94%E7%94%A8%E8%BF%90%E7%BB%B4 ) for Application maintenance 
-10. [taske 11](https://github.com/2019web/web_repository/blob/master/task11.pdf ) for Application performance and usability analysis 
-11. [task 12](https://github.com/2019web/web_repository/blob/master/security) for Security
+1.  [task 2](https://github.com/2019web/web_repository/blob/master/BookstoreOnline.md/) 项目建议书 
+2.  [task 3](https://github.com/2019web/web_repository/blob/master/%E9%9C%80%E6%B1%82%E8%AF%B4%E6%98%8E.md ) 需求文档
+3.  [task 4](https://github.com/2019web/web_repository/tree/master/%E5%BB%BA%E6%A8%A1 ) Web应用模型
+4.  [taks 4](https://github.com/2019web/web_repository/tree/master/UWE ) uwe
+5.  [task 5](https://github.com/2019web/web_repository/blob/master/web%E5%BA%94%E7%94%A8%E6%9E%B6%E6%9E%84.pdf)Web应用架构设计
+6.  [task 6](https://github.com/2019web/web_repository/blob/master/web%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1.pdf) Web应用设计
+7.  [task 7](https://github.com/2019web/web_repository/tree/master/bookstore ) 项目源代码
+8.  [task 8](https://github.com/2019web/web_repository/blob/master/web%E5%BA%94%E7%94%A8%E6%B5%8B%E8%AF%95.pdf)Web应用测试
+9.  [task 9](https://github.com/2019web/web_repository/blob/master/web%E5%BA%94%E7%94%A8%E8%BF%90%E7%BB%B4 ) Web应用维护
+10. [task 10]( ) 组间交互
+11. [task 11](https://github.com/2019web/web_repository/blob/master/task11.pdf ) web应用性能和可用性分析
+12. [task 12](https://github.com/2019web/web_repository/blob/master/security) 安全性分析
